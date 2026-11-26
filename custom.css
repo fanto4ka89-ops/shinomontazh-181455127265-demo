@@ -35,8 +35,8 @@
   box-shadow: 0 20px 60px rgba(0, 0, 0, .5);
 }
 
-/* Переливающаяся кнопка WhatsApp */
-[data-s-msg="whatsapp"] {
+/* Переливающаяся основная кнопка */
+.s-btn:not(.s-btn--ghost) {
   position: relative;
   overflow: hidden;
   background: linear-gradient(120deg, var(--c-accent) 0%, #ffd8b8 50%, var(--c-accent) 100%);
